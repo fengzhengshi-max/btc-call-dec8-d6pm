@@ -7,9 +7,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // The entry: one exact price, no range, plus one sentence of reasoning that
-// names the broken level, the size of the fall and the flow behind it.
+// names the broken level, the fresh close below it and the flow behind it.
 const LINE =
-  "$40,000 at 00:00 UTC on 8 December 2026 — the $45,000 support broke on the quantum-computing selloff, BTC fell 26% in a week to $43,700, and forced liquidations keep pushing price toward the $40,000 round number where dip buyers last stepped in.";
+  "$40,000 at 00:00 UTC on 8 December 2026 — the $45,000 support broke on the quantum-computing selloff, BTC is down 26% in a week to $43,700 with Dec 5 closing at $45,028, and forced liquidations cascade price toward the $40,000 round number where dip buyers last stepped in.";
 
 // The gate: 1 to 280 characters, a single line, nothing else.
 const chars = [...LINE].length;
